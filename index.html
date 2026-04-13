@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quicklist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <button class="back-btn">← Voltar</button>
+
+    <h1>Lista de Compras</h1>
+
+    <div class="input-group">
+      <input type="text" id="itemInput" placeholder="Digite um item...">
+      <button id="addBtn">Adicionar</button>
+    </div>
+
+    <ul id="itemList">
+      <li>
+        <input type="checkbox">
+        <span>Cuscuz</span>
+        <button class="remove-btn">Lixeira</button>
+      </li>
+      <li>
+        <input type="checkbox">
+        <span>Charque</span>
+        <button class="remove-btn">Lixeira</button>
+      </li>
+    </ul>
+  </div>
+
+  <div id="alert" class="alert">Item removido!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
